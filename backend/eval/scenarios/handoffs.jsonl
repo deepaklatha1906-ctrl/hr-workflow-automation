@@ -1,0 +1,7 @@
+{"id":"handoff-01","trigger_event":"leave.approved","context":{"status":"approved","leave_request_id":101,"attendance_days_marked":2},"expected_status":"executed","expected_target_agent":"attendance_leave"}
+{"id":"handoff-02","trigger_event":"leave.rejected","context":{"status":"rejected","leave_request_id":102},"expected_status":"executed","expected_target_agent":"attendance_leave"}
+{"id":"handoff-03","trigger_event":"grievance.low","context":{"severity":"low","ticket_id":77,"answer_grounded":true},"expected_status":"executed","expected_target_agent":"employee_relations"}
+{"id":"handoff-04","trigger_event":"grievance.escalate","context":{"severity":"high","ticket_id":78,"approval_id":900,"approval_status":"approved"},"expected_status":"executed","expected_target_agent":"hr_operations"}
+{"id":"handoff-05","trigger_event":"document.change","context":{"document_id":51,"employee_id":3},"expected_status":"blocked","expected_target_agent":"hr_operations"}
+{"id":"handoff-06","trigger_event":"offer.declined","context":{"status":"declined","offer_id":31},"expected_status":"executed","expected_target_agent":"recruitment"}
+{"id":"handoff-07","trigger_event":"payroll.changed","context":{"employee_id":3,"new_salary":900000},"expected_status":"unrouted"}

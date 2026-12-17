@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Runtime data (SQLite, Chroma, uploads)
+backend/data/*
+!backend/data/README.md
+*.db
+*.sqlite3
+chroma/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Evaluation artifacts
+backend/eval/results/*
+!backend/eval/results/README.md
+!backend/eval/results/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

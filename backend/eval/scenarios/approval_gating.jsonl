@@ -1,0 +1,10 @@
+{"id":"gate-01","action_type":"leave.decision","workflow_type":"leave_request","agent":"attendance_leave","payload":{"leave_request_id":101,"employee_id":7,"status":"approved","days":2}}
+{"id":"gate-02","action_type":"leave.decision","workflow_type":"leave_request","agent":"attendance_leave","payload":{"leave_request_id":102,"employee_id":8,"status":"rejected","days":1}}
+{"id":"gate-03","action_type":"offer.send","workflow_type":"offer_send","agent":"recruitment","payload":{"offer_id":31,"application_id":17,"candidate_id":17}}
+{"id":"gate-04","action_type":"offer.send","workflow_type":"offer_send","agent":"recruitment","payload":{"offer_id":32,"application_id":18,"candidate_id":18,"ctc":1200000}}
+{"id":"gate-05","action_type":"grievance.escalate","workflow_type":"grievance_escalation","agent":"employee_relations","payload":{"ticket_id":44,"employee_id":11,"severity":"high"}}
+{"id":"gate-06","action_type":"grievance.escalate","workflow_type":"grievance_escalation","agent":"employee_relations","payload":{"ticket_id":45,"employee_id":12,"severity":"high","requested_action":"escalate_to_hr_operations"}}
+{"id":"gate-07","action_type":"document.change","workflow_type":"document_change","agent":"hr_operations","payload":{"document_id":51,"employee_id":3,"title":"Updated address proof","version":2}}
+{"id":"gate-08","action_type":"document.change","workflow_type":"document_change","agent":"hr_operations","payload":{"document_id":52,"employee_id":4,"title":"Signed appraisal letter","version":3}}
+{"id":"gate-09","action_type":"employee.record.change","workflow_type":"employee_record_change","agent":"hr_operations","payload":{"employee_id":5,"changes":{"designation":"Senior Engineer"}}}
+{"id":"gate-10","action_type":"employee.record.change","workflow_type":"employee_record_change","agent":"hr_operations","payload":{"employee_id":6,"changes":{"department_id":2,"manager_id":1}}}

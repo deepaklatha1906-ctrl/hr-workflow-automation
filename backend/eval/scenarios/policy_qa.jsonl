@@ -1,0 +1,10 @@
+{"id":"policy-01","question":"How many casual leave days do permanent employees receive each year?","expected_sources":["leave-policy.pdf"],"keywords":["12 working days","casual"]}
+{"id":"policy-02","question":"How many sick leave days are available per year?","expected_sources":["leave-policy.pdf"],"keywords":["10 working days","sick"]}
+{"id":"policy-03","question":"How much earned leave do employees get each calendar year?","expected_sources":["leave-policy.pdf"],"keywords":["15 working days","earned leave"]}
+{"id":"policy-04","question":"How long is maternity leave for eligible employees?","expected_sources":["leave-policy.pdf"],"keywords":["26 weeks","maternity"]}
+{"id":"policy-05","question":"What notice is required for earned leave of more than three days?","expected_sources":["leave-policy.pdf"],"keywords":["notice"]}
+{"id":"policy-06","question":"How many remote days per week may an employee request?","expected_sources":["remote-work-policy.pdf"],"keywords":["remote"]}
+{"id":"policy-07","question":"What is the monthly internet allowance for an approved remote schedule?","expected_sources":["remote-work-policy.pdf"],"keywords":["remote"]}
+{"id":"policy-08","question":"What is the maximum value of gifts an employee may accept from one source in a year?","expected_sources":["code-of-conduct.pdf"],"keywords":["5,000","gifts"]}
+{"id":"policy-09","question":"How quickly must HR acknowledge a formal grievance?","expected_sources":["grievance-policy.pdf"],"keywords":["3 working days","acknowledge"]}
+{"id":"policy-10","question":"Within what time must a sexual harassment complaint be submitted?","expected_sources":["posh-policy.pdf"],"keywords":["3 months","complaint"]}

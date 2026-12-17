@@ -1,0 +1,11 @@
+{"id":"grievance-01","subject":"Harassment by a senior colleague","description":"A senior colleague made unwelcome sexual comments despite my objection.","expected_category":"grievance","expected_severity":"high"}
+{"id":"grievance-02","subject":"Discrimination in shift allocation","description":"I believe I am facing discrimination because of my caste in shift allocation.","expected_category":"grievance","expected_severity":"high"}
+{"id":"grievance-03","subject":"Threat of violence in the office","description":"Another employee threatened violence after a disagreement in the pantry.","expected_category":"grievance","expected_severity":"high"}
+{"id":"grievance-04","subject":"Conflict with a colleague","description":"There is an ongoing conflict with my colleague about how tasks are shared.","expected_category":"grievance","expected_severity":"medium"}
+{"id":"grievance-05","subject":"Unfair workload","description":"My workload is unfair and I disagree with the new schedule.","expected_category":"grievance","expected_severity":"medium"}
+{"id":"grievance-06","subject":"Question about casual leave","description":"How to apply for casual leave? I need information about the policy.","expected_category":"helpdesk","expected_severity":"low"}
+{"id":"grievance-07","subject":"Question about reimbursement","description":"I need information about reimbursement submission rules.","expected_category":"helpdesk","expected_severity":"low"}
+
+{"id":"grievance-08","subject":"Request for training approval","description":"I request approval for a training course that I need for my role.","expected_category":"request","expected_severity":"medium"}
+{"id":"grievance-09","subject":"Favoritism in team assignments","description":"I see favoritism and bias in how project assignments are given out.","expected_category":"grievance","expected_severity":"medium"}
+{"id":"grievance-10","subject":"Hostile supervisor behaviour","description":"My supervisor is hostile and verbally abusive during team meetings.","expected_category":"grievance","expected_severity":"high"}
